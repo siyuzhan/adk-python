@@ -848,7 +848,7 @@ class ConnectionsClient:
           "Authorization": f"Bearer {self._get_access_token()}",
       }
 
-      response = requests.get(url, headers=headers)
+      response = requests.get(url, headers=headers, timeout=60)
       response.raise_for_status()
       return response
 

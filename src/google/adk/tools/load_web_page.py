@@ -28,7 +28,7 @@ def load_web_page(url: str) -> str:
   """
   from bs4 import BeautifulSoup
 
-  response = requests.get(url)
+  response = requests.get(url, timeout=30)
 
   if response.status_code == 200:
     soup = BeautifulSoup(response.content, 'lxml')
