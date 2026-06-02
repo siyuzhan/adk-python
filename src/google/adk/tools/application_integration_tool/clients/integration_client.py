@@ -101,7 +101,7 @@ class IntegrationClient:
           ],
           "fileFormat": "JSON",
       }
-      response = requests.post(url, headers=headers, json=data)
+      response = requests.post(url, headers=headers, json=data, timeout=60)
       response.raise_for_status()
       spec = response.json().get("openApiSpec", {})
       return json.loads(spec)

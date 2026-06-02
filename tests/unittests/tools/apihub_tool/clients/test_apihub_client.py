@@ -73,6 +73,7 @@ class TestAPIHubClient:
             "accept": "application/json, text/plain, */*",
             "Authorization": "Bearer mocked_token",
         },
+        timeout=60,
     )
 
   @patch("requests.get")
@@ -104,6 +105,7 @@ class TestAPIHubClient:
             "accept": "application/json, text/plain, */*",
             "Authorization": "Bearer mocked_token",
         },
+        timeout=60,
     )
 
   @patch("requests.get")
@@ -126,6 +128,7 @@ class TestAPIHubClient:
             "accept": "application/json, text/plain, */*",
             "Authorization": "Bearer mocked_token",
         },
+        timeout=60,
     )
 
   @patch("requests.get")
@@ -150,6 +153,7 @@ class TestAPIHubClient:
             "accept": "application/json, text/plain, */*",
             "Authorization": "Bearer mocked_token",
         },
+        timeout=60,
     )
 
   @patch("requests.get")
