@@ -88,6 +88,7 @@ class TestConnectionsClient:
               "Content-Type": "application/json",
               "Authorization": f"Bearer {mock_credentials.token}",
           },
+          timeout=60,
       )
 
   def test_execute_api_call_credential_error(

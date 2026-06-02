@@ -148,6 +148,7 @@ class TestIntegrationClient:
               }],
               "fileFormat": "JSON",
           },
+          timeout=60,
       )
 
   def test_get_openapi_spec_for_integration_credential_error(
